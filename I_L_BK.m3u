@@ -236,46 +236,8 @@ https://janson-supersimplesongs-1-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Xiaomi TV" ,Drone TV
 ================================================================Pakistan ==========================================================================================================
 
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/10tv.png" tvg-id="147" tvg-name="10tv" , 10TV
-https://in1.sunilprasad.com.np/yuppLive/10tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mahaa-tv.png" tvg-id="106" tvg-name="mahaa-tv" , Mahaa TV
-https://in1.sunilprasad.com.np/yuppLive/mahaa-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/inews.png" tvg-id="141" tvg-name="inews" , iNews
-https://in1.sunilprasad.com.np/yuppLive/inews/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aquwob.png" tvg-id="33" tvg-name="zee-news-telugu" , Zee News Telugu
-https://in1.sunilprasad.com.np/yuppLive/zee-news-telugu/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/big-tv.png" tvg-id="133" tvg-name="big-tv" , BIG TV
-https://in1.sunilprasad.com.np/yuppLive/big-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hmtv.png" tvg-id="102" tvg-name="hmtv" , HMTV
-https://in1.sunilprasad.com.np/yuppLive/hmtv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vncsik.png" tvg-id="139" tvg-name="cvr-news" , CVR News
-https://in1.sunilprasad.com.np/yuppLive/cvr-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/loonbb.png" tvg-id="148" tvg-name="6tv" , 6TV
-https://in1.sunilprasad.com.np/yuppLive/6tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png" tvg-id="319" tvg-name="brk-news" , BRK News
-https://in1.sunilprasad.com.np/yuppLive/brk-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/studio-one-plus.png" tvg-id="321" tvg-name="studio-one-plus" , Studio One Plus
-https://in1.sunilprasad.com.np/yuppLive/studio-one-plus/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ivzkvy.png" tvg-id="10" tvg-name="tv9-kannada" , TV9 Kannada
-https://in1.sunilprasad.com.np/yuppLive/tv9-kannada/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ssufdl.png" tvg-id="230" tvg-name="republic-kannada" , Republic Kannada
-https://in1.sunilprasad.com.np/yuppLive/republic-kannada/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tv5-kannada.png" tvg-id="211" tvg-name="tv5-kannada" , TV5 Kannada
-https://in1.sunilprasad.com.np/yuppLive/tv5-kannada/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/news-1st.png" tvg-id="181" tvg-name="news-1st" , News 1st
-https://in1.sunilprasad.com.np/yuppLive/news-1st/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/gujarat-first.png" tvg-id="313" tvg-name="gujarat-first" , Gujarat First
-https://in1.sunilprasad.com.np/yuppLive/gujarat-first/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vcevdy.png" tvg-id="12" tvg-name="tv9-gujarati" , TV9 Gujarati
-https://in1.sunilprasad.com.np/yuppLive/tv9-gujarati/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ymbgfv.png" tvg-id="228" tvg-name="abp-asmita" , ABP Asmita
-https://in1.sunilprasad.com.np/yuppLive/abp-asmita/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vbezgf.png" tvg-id="32" tvg-name="zee-24-kalak" , Zee 24 Kalak
-https://in1.sunilprasad.com.np/yuppLive/zee-24-kalak/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/fnyvfg.png" tvg-id="103" tvg-name="mantavya-news" , Mantavya News
-https://in1.sunilprasad.com.np/yuppLive/mantavya-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vtv-gujarati.png" tvg-id="165" tvg-name="vtv-gujarati" , VTV Gujarati
-https://in1.sunilprasad.com.np/yuppLive/vtv-gujarati/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
+
+
 #EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/rkpgdq.png" tvg-id="15" tvg-name="zee-punjab-haryana-himachal" , Zee Punjab Haryana Himachal
 https://in1.sunilprasad.com.np/yuppLive/zee-punjab-haryana-himachal/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
 #EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/uudnpd.png" tvg-id="27" tvg-name="zee-salaam" , Zee Salaam
@@ -728,76 +690,8 @@ https://in1.sunilprasad.com.np/wavespb/10542/master.m3u8|user-agent=Dalvik/2.1.0
 https://in1.sunilprasad.com.np/wavespb/10569/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
 #EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/2138456152KISSAN_TVSETS_TVW_720x960.webp" tvg-id="10540" tvg-name="dd-kisan" , DD KISAN
 https://in1.sunilprasad.com.np/wavespb/10540/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1423354137DD_URDU______720x960.webp" tvg-id="10570" tvg-name="dd-urdu" , DD URDU
-https://in1.sunilprasad.com.np/wavespb/10570/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/584732940DD_MADHYAPRADESH__TV___mob___384x512.webp" tvg-id="10583" tvg-name="dd-madhyapradesh" , DD MADHYAPRADESH
-https://in1.sunilprasad.com.np/wavespb/10583/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/362822384DD_ARUNPRABHA___mob___384x512.webp" tvg-id="10557" tvg-name="dd-arunprabha" , DD Arunprabha
-https://in1.sunilprasad.com.np/wavespb/10557/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/319452459DD_YADGIRI_____TV____720x960.webp" tvg-id="10579" tvg-name="dd-yadgiri" , DD YADGIRI
-https://in1.sunilprasad.com.np/wavespb/10579/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1266576310DD_GOA_____mob___384x512.webp" tvg-id="10592" tvg-name="dd-goa" , DD GOA
-https://in1.sunilprasad.com.np/wavespb/10592/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/127887391DD_HARYANA__TV___mob___384x512.webp" tvg-id="10580" tvg-name="dd-haryana" , DD HARYANA
-https://in1.sunilprasad.com.np/wavespb/10580/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1424331982DD_RAJASTHAN____TV___mob___384x512.webp" tvg-id="10835" tvg-name="dd-rajasthan" , DD Rajasthan
-https://in1.sunilprasad.com.np/wavespb/10835/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/23822241dd_assam__720x960.webp" tvg-id="10604" tvg-name="dd-assam" , DD ASSAM
-https://in1.sunilprasad.com.np/wavespb/10604/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1288453584DD_nagaland__mob___384x512.webp" tvg-id="10603" tvg-name="dd-nagaland" , DD NAGALAND
-https://in1.sunilprasad.com.np/wavespb/10603/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1184556042dd_saptagiri___384x512.webp" tvg-id="10600" tvg-name="dd-saptagiri" , DD SAPTAGIRI
-https://in1.sunilprasad.com.np/wavespb/10600/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1984938843dd_meghalaya___384x512.webp" tvg-id="10599" tvg-name="dd-meghalaya" , DD MEGHALAYA
-https://in1.sunilprasad.com.np/wavespb/10599/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1262770871DD_jharkhand____TV___mob___384x512.webp" tvg-id="10589" tvg-name="dd-jharkhand" , DD Jharkhand
-https://in1.sunilprasad.com.np/wavespb/10589/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1707481475DD_BIHAR__mob___384x512.webp" tvg-id="10588" tvg-name="dd-bihar" , DD BIHAR
-https://in1.sunilprasad.com.np/wavespb/10588/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1433342199DD_uttar_pradesh_mob___384x512.webp" tvg-id="10587" tvg-name="dd-up" , DD UP
-https://in1.sunilprasad.com.np/wavespb/10587/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/780314109DD_HIMACHAL__mob___384x512.webp" tvg-id="10586" tvg-name="dd-himanchal" , DD HIMANCHAL
-https://in1.sunilprasad.com.np/wavespb/10586/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/547734520DD_BANGLA_TVSETS_TVW_720x960.webp" tvg-id="10558" tvg-name="dd-bangla" , DD BANGLA
-https://in1.sunilprasad.com.np/wavespb/10558/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/251956268DD_uttarakhand___720x960.webp" tvg-id="10581" tvg-name="dd-uttrakhand" , DD UTTRAKHAND
-https://in1.sunilprasad.com.np/wavespb/10581/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/17163527DD_TRIPURA____720x960.webp" tvg-id="10578" tvg-name="dd-tripura" , DD Tripura
-https://in1.sunilprasad.com.np/wavespb/10578/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1443058650DD_malayalam_______384x512.webp" tvg-id="10582" tvg-name="dd-malayalam" , DD MALAYALAM
-https://in1.sunilprasad.com.np/wavespb/10582/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/415330353DD_SHAYADRI_____TV____720x960.webp" tvg-id="10576" tvg-name="dd-sahyadri" , DD Sahyadri
-https://in1.sunilprasad.com.np/wavespb/10576/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1001788609DD_punjabi_TVSETS_TVW_720x960.webp" tvg-id="10575" tvg-name="dd-punjabi" , DD PUNJABI
-https://in1.sunilprasad.com.np/wavespb/10575/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/868969999DD_girnar________384x512.webp" tvg-id="10573" tvg-name="dd-girnar" , DD GIRNAR
-https://in1.sunilprasad.com.np/wavespb/10573/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/518137715DD_CHHATTISGARH___mob___384x512.webp" tvg-id="10571" tvg-name="dd-chhattisgarh" , DD CHHATTISGARH
-https://in1.sunilprasad.com.np/wavespb/10571/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/562233073DD_CHANDANA___TV____720x960.webp" tvg-id="10601" tvg-name="dd-chandana" , DD CHANDANA
-https://in1.sunilprasad.com.np/wavespb/10601/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/351929532DD_TAMIL____TV____720x960.webp" tvg-id="10577" tvg-name="dd-tamil" , DD TAMIL
-https://in1.sunilprasad.com.np/wavespb/10577/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1279237758DD_ODIA____mob___384x512.webp" tvg-id="10562" tvg-name="dd-odia" , DD ODIA
-https://in1.sunilprasad.com.np/wavespb/10562/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/92830746DD_MIZORAM____mob___384x512.webp" tvg-id="10561" tvg-name="dd-mizoram" , DD MIZORAM
-https://in1.sunilprasad.com.np/wavespb/10561/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/746617482DD_MANIPUR____mob___384x512.webp" tvg-id="10560" tvg-name="dd-manipur" , DD MANIPUR
-https://in1.sunilprasad.com.np/wavespb/10560/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1742238721DD_kashir_____mob___384x512.webp" tvg-id="10559" tvg-name="dd-kashir" , DD KASHIR
-https://in1.sunilprasad.com.np/wavespb/10559/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://ntv.newitventure.com//images/channel_logos/1.png" tvg-id="2001" tvg-name="ntv" , NTV
-https://in1.sunilprasad.com.np/ntvLive/ntv/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://ntv.newitventure.com//images/channel_logos/2.png" tvg-id="2002" tvg-name="ntv-plus" , NTV Plus
-https://in1.sunilprasad.com.np/ntvLive/ntv-plus/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://ntv.newitventure.com//images/channel_logos/3.png" tvg-id="2003" tvg-name="ntv-news" , NTV News
-https://in1.sunilprasad.com.np/ntvLive/ntv-news/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://ntv.newitventure.com//images/channel_logos/4.png" tvg-id="2004" tvg-name="ntv-kohalpur" , NTV Kohalpur
-https://in1.sunilprasad.com.np/ntvLive/ntv-kohalpur/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://ntv.newitventure.com//images/channel_logos/600.png" tvg-id="2005" tvg-name="ntv-itahari" , NTV Itahari
-https://in1.sunilprasad.com.np/ntvLive/ntv-itahari/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://play-lh.googleusercontent.com/CQSmPpi6-l-S44IER_44ytPqQ-V4CbCPWspMJGNp3rYcD6VIEdiBenpMBB0DAi2Vow" tvg-id="2006" tvg-name="kantipur-sd" , Kantipur SD
-https://in1.sunilprasad.com.np/ktvLive/kantipur-sd/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
+
+
 
 
 #EXTINF:-1 group-title="HINDI | TV" tvg-name=" Nat Geo" , Nat Geo
